@@ -9,13 +9,12 @@
   
   <p>{{ $greeting }}</p>
   <ul>
-    <li>Post List</li>
-    <li>
-        <a href="/post/{{ $posts[0]['id'] }}">{{ $posts[0]['name'] }}</a>
-    </li>
-    <li>
-        <a href="/post/{{ $posts[1]['id'] }}">{{ $posts[1]['name'] }}</a>
-    </li>
+    @foreach ($posts as $post )
+        <li>
+            <p>{{ $post['name'] }}</p>
+            <a href="/post/{{ $post['id'] }}">View Details</a>
+        </li>
+    @endforeach
   </ul>
   
 </body>
