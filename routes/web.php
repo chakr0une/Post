@@ -15,6 +15,10 @@ Route::get('/post', function () {
     return view('post.index', ['greeting' => 'hello', 'posts' => $posts]);
 });
 
+Route::get('/post/create', function () {
+    return view('post.create');
+});
+
 Route::get('/post/{id}', function ($id) {
     return view('post.show')->with('id', $id);
 });
