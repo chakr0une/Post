@@ -1,10 +1,4 @@
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Post App</title>
-</head>
-<body>
+<x-layout>
   <h2>Currently Available Posts</h2>
   
   <p>{{ $greeting }}</p>
@@ -16,6 +10,4 @@
         </li>
     @endforeach
   </ul>
-  
-</body>
-</html>
+</x-layout>
