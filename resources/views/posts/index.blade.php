@@ -6,7 +6,7 @@
     @foreach ($posts as $post )
         <li>
             <p>{{ $post['name'] }}</p>
-            <a href="/post/{{ $post['id'] }}">View Details</a>
+            <a href="/posts/{{ $post['id'] }}">View Details</a>
         </li>
     @endforeach
   </ul>

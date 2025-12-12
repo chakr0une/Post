@@ -8,8 +8,8 @@
 <body>
     <header>
         <nav>
-            <a href="/post">All Posts</a>
-            <a href="/post/create">Create New Post</a>
+            <a href="/posts">All Posts</a>
+            <a href="/posts/create">Create New Post</a>
         </nav>
     </header>
 
