@@ -5,8 +5,9 @@
   <ul>
     @foreach ($posts as $post )
         <li>
-            <p>{{ $post['name'] }}</p>
-            <a href="/posts/{{ $post['id'] }}">View Details</a>
+          <x-card href="/posts/{{ $post['id'] }}" :highlight="$post['age'] > 20">
+            <h3>{{ $post['name'] }}</h3>
+          </x-card>
         </li>
     @endforeach
   </ul>
