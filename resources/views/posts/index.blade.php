@@ -1,7 +1,6 @@
 <x-layout>
   <h2>Currently Available Posts</h2>
   
-  <p>{{ $greeting }}</p>
   <ul>
     @foreach ($posts as $post )
         <li>
