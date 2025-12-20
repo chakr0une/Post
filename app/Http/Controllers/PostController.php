@@ -24,6 +24,7 @@ class PostController extends Controller
     // @route  GET /posts/create
     public function create()
     {
+        return view('posts.create');
     }
 
     // @desc   Store a new post
@@ -36,6 +37,9 @@ class PostController extends Controller
     // @route  GET /posts/{id}
     public function show(string $id)
     {
+        $post = Post::findOrFail($id);
+
+        return view('posts.show')->with('post', $post);
     }
 
     // @desc   Show the form for editing a post
