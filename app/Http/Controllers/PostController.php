@@ -11,11 +11,7 @@ class PostController extends Controller
     // @route  GET /posts
     public function index()
     {
-        // Fetches all rows from the posts table
-        // $posts = Post::all();
-
-        // Fetches all rows from the posts table but sorted by the created_at column in descending order (newest first).
-        $posts = Post::orderBy('created_at', 'desc')->get();
+        $posts = Post::orderBy('created_at', 'desc')->paginate(5);
 
         return view('posts.index')->with('posts', $posts);
     }
