@@ -9,8 +9,9 @@
 <body>
     <header>
         <nav>
-            <a href="/posts">All Posts</a>
-            <a href="/posts/create">Create New Post</a>
+            <a href="/">Home</a>
+            <a href={{ route("posts.index") }}>All Posts</a>
+            <a href="{{ route('posts.create') }}">Create New Post</a>
         </nav>
     </header>
 

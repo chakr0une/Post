@@ -4,7 +4,7 @@
   <ul>
     @foreach ($posts as $post )
         <li>
-          <x-card href="/posts/{{ $post->id }}">
+          <x-card href="{{ route('posts.show',$post->id) }}">
             <h3>{{ $post->title }}</h3>
           </x-card>
         </li>
