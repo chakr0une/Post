@@ -11,7 +11,7 @@ class PostController extends Controller
     // @route  GET /posts
     public function index()
     {
-        $posts = Post::orderBy('created_at', 'desc')->paginate(5);
+        $posts = Post::with('user')->orderBy('created_at', 'desc')->paginate(5);
 
         return view('posts.index')->with('posts', $posts);
     }
@@ -33,7 +33,7 @@ class PostController extends Controller
     // @route  GET /posts/{id}
     public function show(string $id)
     {
-        $post = Post::findOrFail($id);
+        $post = Post::with('user')->findOrFail($id);
 
         return view('posts.show')->with('post', $post);
     }
