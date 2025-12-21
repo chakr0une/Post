@@ -16,17 +16,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        DB::table('users')->truncate();
+        // Delete all users (cascade will clean posts)
+        User::query()->delete();
 
-        // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
-
-        DB::table('posts')->truncate();
-
+        // Call dedicated seeders
         $this->call([
             TestUserSeeder::class,
             PostSeeder::class,
