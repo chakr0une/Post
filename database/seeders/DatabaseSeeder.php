@@ -28,6 +28,7 @@ class DatabaseSeeder extends Seeder
         DB::table('posts')->truncate();
 
         $this->call([
+            TestUserSeeder::class,
             PostSeeder::class,
         ]);
     }
