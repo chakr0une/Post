@@ -6,6 +6,10 @@
         <li>
           <x-card href="{{ route('posts.show',$post->id) }}">
             <h3>{{ $post->title }}</h3>
+            <div>
+              <h3>{{ $post->name }}</h3>
+              <p>{{ $post->user->name }}</p>
+            </div>
           </x-card>
         </li>
     @endforeach
