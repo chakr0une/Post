@@ -1,6 +1,6 @@
 <x-layout>
     <div class="max-w-2xl mx-auto bg-white shadow-md rounded-lg p-6">
-        <form action="" class="">
+        <form action="{{ route('posts.store') }}" method="POST">
             @csrf
             <h1 class="text-2xl font-bold mb-6">Create a New Post</h1>
             {{-- Title --}}

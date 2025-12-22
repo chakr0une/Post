@@ -27,6 +27,20 @@ class PostController extends Controller
     // @route  POST /posts
     public function store(Request $request)
     {
+        $validated = $request->validate([
+            'title' => 'required|string|max:255',
+            'flairs' => 'required|string|max:255',
+            'body' => 'required|string',
+            // 'user_id' => auth()->id(), // attach to logged-in user
+        ]);
+
+        Post::create([
+            'title' => $validated['title'],
+            'flairs' => $validated['flairs'],
+            'body' => $validated['body'],
+            'user_id' => 1
+        ]);
+        return redirect()->route('posts.index');
     }
 
     // @desc   Show a single post

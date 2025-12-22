@@ -10,7 +10,7 @@ class Post extends Model
     /** @use HasFactory<\Database\Factories\PostFactory> */
     use HasFactory;
 
-    protected $fillable = ['title', 'flairs', 'body'];
+    protected $fillable = ['title', 'flairs', 'body', 'user_id'];
 
     public function user()
     {
