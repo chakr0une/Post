@@ -38,7 +38,7 @@ header {
     @apply bg-white;
 
     nav {
-        @apply flex items-center gap-5 max-w-screen-lg px-12 py-4 mx-auto;
+        @apply flex items-center gap-5 max-w-5xl px-12 py-4 mx-auto;
     }
     h1 {
         @apply mr-auto;
@@ -57,7 +57,7 @@ textarea {
 
 /* custom classes */
 .container {
-    @apply max-w-screen-lg mx-auto px-12 py-8;
+    @apply max-w-5xl mx-auto px-12 py-8;
 }
 .card {
     @apply bg-white rounded border border-gray-200 px-3 py-3 my-2 flex justify-between items-center;
