@@ -40,7 +40,7 @@ class PostController extends Controller
             'body' => $validated['body'],
             'user_id' => 1
         ]);
-        return redirect()->route('posts.index');
+        return redirect()->route('posts.index')->with('success', 'Post was created');
     }
 
     // @desc   Show a single post
@@ -71,6 +71,6 @@ class PostController extends Controller
         $post = Post::findOrFail($id);
         $post->delete();
 
-        return redirect()->route('posts.index');
+        return redirect()->route('posts.index')->with('success', 'Post was deleted');
     }
 }
