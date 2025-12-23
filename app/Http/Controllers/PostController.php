@@ -45,9 +45,10 @@ class PostController extends Controller
 
     // @desc   Show a single post
     // @route  GET /posts/{id}
-    public function show(string $id)
+    public function show(Post $post)
     {
-        $post = Post::with('user')->findOrFail($id);
+        // $post = Post::with('user')->findOrFail($id);
+        $post->load('user');
 
         return view('posts.show')->with('post', $post);
     }
@@ -66,9 +67,8 @@ class PostController extends Controller
 
     // @desc  Delete a post
     // @route DELETE /posts/{id}
-    public function destroy(string $id)
+    public function destroy(Post $post)
     {
-        $post = Post::findOrFail($id);
         $post->delete();
 
         return redirect()->route('posts.index')->with('success', 'Post was deleted');
