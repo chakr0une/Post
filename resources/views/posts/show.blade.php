@@ -6,4 +6,11 @@
     <p><strong>Post flairs:</strong> {{ $post->flairs }}</p>
     <p>{{ $post->body }}</p>
   </div>
+
+  <form action="{{ route('posts.destroy', $post->id) }}" method="Post">
+    @csrf
+    @method('DELETE')
+
+    <button type="submit" class="btn my-4">Delete Post</button>
+  </form>
 </x-layout>

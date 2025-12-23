@@ -68,5 +68,9 @@ class PostController extends Controller
     // @route DELETE /posts/{id}
     public function destroy(string $id)
     {
+        $post = Post::findOrFail($id);
+        $post->delete();
+
+        return redirect()->route('posts.index');
     }
 }
